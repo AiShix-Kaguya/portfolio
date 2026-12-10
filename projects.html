@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projets | Portfolio BTS SIO SLAM</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/script.js" defer></script>
+  <script src="assets/network.js" defer></script>
+</head>
+<body>
+  <canvas class="backdrop" aria-hidden="true"></canvas>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header>
+    <div class="nav-inner">
+      <a class="brand" href="index.html">NLB<span>.</span></a>
+      <nav aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="about.html">À propos</a>
+        <a href="projects.html" aria-current="page">Projets</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button id="theme" type="button" aria-label="Changer de thème">☀</button>
+    </div>
+  </header>
+  <main id="contenu">
+<section id="projets">
+    
+    <h1>
+     Mes projets
+    </h1>
+    <div class="cards project-grid">
+     <article class="project-card newsletter-card">
+      <small>
+       PROFESSIONNEL / AUTOMATISATION
+      </small>
+      <h3>
+       Générateur de newsletters RAJA
+      </h3>
+      <p>
+       Un outil qui génère une newsletter HTML à partir d’un fichier Excel. Le modèle sélectionne l’en-tête et le pied de page selon le pays choisi et affiche jusqu’à huit produits.
+      </p>
+      <div class="project-visual newsletter-flow">
+        <ol aria-label="Étapes de génération">
+          <li>Fichier Excel</li>
+          <li>Choix du pays</li>
+          <li>Newsletter HTML</li>
+        </ol>
+      </div>
+      <details>
+       <summary>
+        Déploiement du prototype
+       </summary>
+       <p>
+        Le prototype a été testé en local puis installé sur un serveur de travail.
+       </p>
+      </details>
+     </article>
+     <article class="project-card rift-card">
+      <small>
+       PERSONNEL / WEB
+      </small>
+      <h3>
+       Rift Battleground TCG
+      </h3>
+      <p>
+       Un jeu de cartes en ligne avec des combats au tour par tour en 1v1 et 2v2, un mode classé et un système de progression des joueurs et des cartes.
+      </p>
+      <a class="project-visual rift-preview" href="assets/rift-battleground-combat.png" target="_blank" rel="noopener" aria-label="Agrandir la capture de Rift Battleground TCG">
+        <img src="assets/rift-battleground-combat.png" width="1915" height="910" alt="Un combat de Rift Battleground TCG avec six cartes réparties entre les deux joueurs.">
+      </a>
+      <a class="secondary project-link" href="https://rift-battleground-tcg.pages.dev/" rel="noopener" target="_blank">
+       Voir le prototype ↗
+      </a>
+     </article>
+    </div>
+   </section>
+  </main>
+</body>
+</html>
