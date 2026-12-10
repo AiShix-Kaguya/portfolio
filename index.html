@@ -14,9 +14,6 @@
   <header>
     <div class="nav-inner">
       <a class="brand" href="#accueil">NLB<span>.</span></a>
-      <button class="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="Ouvrir le menu">
-        <span aria-hidden="true">☰</span>
-      </button>
       <nav id="primary-nav" aria-label="Navigation principale">
         <a href="#accueil">Accueil</a>
         <a href="#profil">À propos</a>
@@ -24,6 +21,16 @@
         <a href="#veille">Veille</a>
         <a href="#contact">Contact</a>
       </nav>
+      <details class="mobile-navigation">
+        <summary><span aria-hidden="true">☰</span> Menu</summary>
+        <nav id="mobile-nav" aria-label="Navigation principale">
+        <a href="#accueil">Accueil</a>
+        <a href="#profil">À propos</a>
+        <a href="#projets">Projets</a>
+        <a href="#veille">Veille</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      </details>
       <button id="theme" type="button" aria-label="Changer de thème">☀</button>
     </div>
   </header>

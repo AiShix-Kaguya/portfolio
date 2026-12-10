@@ -404,28 +404,33 @@ nav a:hover, nav a[aria-current="page"] {
   .actions > a { display: inline-flex; align-items: center; min-height: 44px; }
 }
 
-.nav-toggle { display: none; }
+.mobile-navigation { display: none; }
+
 @media (max-width: 720px) {
-  .nav-inner[data-mobile-menu] { position: relative; flex-wrap: nowrap; gap: 8px; }
-  [data-mobile-menu] .nav-toggle {
-    display: grid;
-    place-items: center;
-    width: 44px;
-    height: 44px;
-    margin-left: auto;
-    padding: 0;
+  .nav-inner { position: relative; flex-wrap: nowrap; gap: 8px; }
+  .nav-inner #primary-nav { display: none; }
+  .mobile-navigation { display: block; margin-left: auto; }
+  .mobile-navigation summary {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    min-height: 44px;
+    padding: 0 11px;
     border: 1px solid var(--line);
+    border-radius: 9px;
     background: var(--soft);
     color: var(--text);
-    font-size: 1.25rem;
+    font-size: .85rem;
+    list-style: none;
   }
-  [data-mobile-menu] #theme { margin-left: 0; }
-  [data-mobile-menu] #primary-nav {
-    display: none;
+  .mobile-navigation summary::-webkit-details-marker { display: none; }
+  .mobile-navigation summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .mobile-navigation[open] summary { border-color: var(--accent); }
+  .nav-inner #mobile-nav {
     position: absolute;
     top: 100%;
     right: 16px;
-    width: min(260px, calc(100% - 32px));
+    width: min(250px, calc(100% - 32px));
     flex-direction: column;
     align-items: stretch;
     gap: 0;
@@ -435,7 +440,7 @@ nav a:hover, nav a[aria-current="page"] {
     background: var(--surface);
     box-shadow: var(--shadow);
   }
-  [data-mobile-menu] .nav-toggle[aria-expanded="true"] + #primary-nav { display: flex; }
-  [data-mobile-menu] #primary-nav a { padding-inline: 12px; }
-  body:has([data-mobile-menu]) main section[id] { scroll-margin-top: 76px; }
+  .mobile-navigation:not([open]) #mobile-nav { display: none; }
+  #mobile-nav a { padding-inline: 12px; }
+  #theme { margin-left: 0; }
 }
