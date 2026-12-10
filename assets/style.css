@@ -365,3 +365,33 @@ section:not(.intro) h1::after {
   color: var(--text);
   font-size: .78rem;
 }
+
+.watch-intro > p, #suivi-veille + p { max-width: 66ch; }
+.cv-card > div, .project-card, .intro > * { min-width: 0; }
+
+@media (max-width: 720px) {
+  main { padding-inline: clamp(16px, 5vw, 28px); }
+  .nav-inner { gap: 6px 12px; padding: 8px clamp(16px, 5vw, 28px); }
+  .nav-inner nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 0 14px;
+    overflow: visible;
+    padding: 0;
+  }
+  nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 6px 0; font-size: .8125rem; }
+  #theme { width: 44px; height: 44px; }
+  section { padding-block: 36px; scroll-margin-top: 175px; }
+  .home .intro { padding-block: 28px 42px; }
+  .home .intro .home-title { font-size: clamp(32px, 9.5vw, 62px); }
+  .project-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .project-card, .cv-card { padding: clamp(16px, 4vw, 25px); }
+  .cv-card { align-items: flex-start; }
+  #contact article { overflow-wrap: anywhere; }
+}
+@media (max-width: 380px) {
+  .cv-card { flex-direction: column; }
+  .actions { margin-top: 20px; }
+  .actions > a { padding-inline: 14px; }
+}
