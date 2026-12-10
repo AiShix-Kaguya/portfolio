@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Accueil | Portfolio BTS SIO SLAM</title>
+  <title>Nathan Lorent--Bonjour | Portfolio BTS SIO SLAM</title>
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/script.js" defer></script>
   <script src="assets/network.js" defer></script>
@@ -13,19 +13,19 @@
   <a class="skip" href="#contenu">Aller au contenu</a>
   <header>
     <div class="nav-inner">
-      <a class="brand" href="index.html">NLB<span>.</span></a>
+      <a class="brand" href="#accueil">NLB<span>.</span></a>
       <nav aria-label="Navigation principale">
-        <a href="index.html" aria-current="page">Accueil</a>
-        <a href="about.html">À propos</a>
-        <a href="projects.html">Projets</a>
-        <a href="veille.html">Veille</a>
-        <a href="contact.html">Contact</a>
+        <a href="#accueil">Accueil</a>
+        <a href="#profil">À propos</a>
+        <a href="#projets">Projets</a>
+        <a href="#veille">Veille</a>
+        <a href="#contact">Contact</a>
       </nav>
       <button id="theme" type="button" aria-label="Changer de thème">☀</button>
     </div>
   </header>
-  <main id="contenu">
-<section class="intro">
+  <main id="contenu" tabindex="-1">
+<section class="intro" id="accueil">
   <div>
     <p class="track">Étudiant en BTS SIO SLAM</p>
     <h1 class="home-title">Nathan<br>
@@ -34,8 +34,8 @@
     <p class="subtitle" data-rotate>Je crée des projets web.</p>
     <p class="intro-description">Je développe des applications, des outils d’automatisation et un jeu de cartes en ligne. Découvre mon parcours et mes réalisations.</p>
     <div class="actions">
-      <a class="button" href="projects.html">Voir mes projets</a>
-      <a class="secondary" href="contact.html">Me contacter</a>
+      <a class="button" href="#projets">Voir mes projets</a>
+      <a class="secondary" href="#contact">Me contacter</a>
     </div>
   </div>
   <div class="console">
@@ -50,6 +50,161 @@
 };</code></pre>
   </div>
 </section>
+
+<section id="profil">
+    
+    <h2 class="section-title">Nathan Lorent--Bonjour</h2>
+    <p>
+     Je m’intéresse au développement logiciel, à la programmation et à la création de solutions numériques. Mes projets me permettent de mettre en pratique les connaissances acquises en formation et de développer mon autonomie.
+    </p>
+   </section>
+<section id="cv">
+    <article class="cv-card">
+      <span class="document-format" aria-hidden="true">PDF</span>
+      <div>
+        <h2>Curriculum vitæ</h2>
+        <div class="actions">
+          <a class="button" href="assets/cv-nathan-lorent-bonjour.pdf" target="_blank" rel="noopener">Consulter le CV</a>
+          <a class="secondary" href="assets/cv-nathan-lorent-bonjour.pdf" download>Télécharger le PDF</a>
+        </div>
+      </div>
+    </article>
+   </section>
+<section id="parcours">
+    
+    <h2>
+     Mon parcours
+    </h2>
+    <div class="cards">
+     <article>
+      <small>
+       Formation en cours
+      </small>
+      <h3>
+       BTS SIO — SLAM
+      </h3>
+      <p>
+       Développement d’applications, bases de données, conception logicielle et cybersécurité.
+      </p>
+     </article>
+     <article>
+      <small>
+       Expérience professionnelle
+      </small>
+      <h3>
+       Projet RAJA
+      </h3>
+      <p>
+       Création d’un prototype de génération de newsletters HTML à partir de fichiers Excel et mise en service sur un serveur de travail.
+      </p>
+     </article>
+    </div>
+   </section>
+<section id="competences">
+    <h2>Compétences techniques</h2>
+    <div class="cards">
+      <article>
+        <h3>Développement web</h3>
+        <p>HTML, CSS et JavaScript pour créer des interfaces responsives et des fonctionnalités interactives.</p>
+      </article>
+      <article>
+        <h3>Automatisation</h3>
+        <p>Traitement de données Excel et génération de newsletters HTML à partir de modèles.</p>
+      </article>
+      <article>
+        <h3>Tests et déploiement</h3>
+        <p>Prototypage, tests locaux, correction de bugs et mise en service sur un serveur. Outils utilisés : Git, GitHub, VS Code et WinSCP.</p>
+      </article>
+    </div>
+   </section>
+
+<section id="projets">
+    
+    <h2 class="section-title">
+     Mes projets
+    </h2>
+    <div class="cards project-grid">
+     <article class="project-card newsletter-card">
+      <small>
+       PROFESSIONNEL / AUTOMATISATION
+      </small>
+      <h3>
+       Générateur de newsletters RAJA
+      </h3>
+      <p>
+       Un outil qui génère une newsletter HTML à partir d’un fichier Excel. Le modèle sélectionne l’en-tête et le pied de page selon le pays choisi et affiche jusqu’à huit produits.
+      </p>
+      <div class="project-visual newsletter-flow">
+        <ol aria-label="Étapes de génération">
+          <li>Fichier Excel</li>
+          <li>Choix du pays</li>
+          <li>Newsletter HTML</li>
+        </ol>
+      </div>
+      <details>
+       <summary>
+        Déploiement du prototype
+       </summary>
+       <p>
+        Le prototype a été testé en local puis installé sur un serveur de travail.
+       </p>
+      </details>
+     </article>
+     <article class="project-card rift-card">
+      <small>
+       PERSONNEL / WEB
+      </small>
+      <h3>
+       Rift Battleground TCG
+      </h3>
+      <p>
+       Un jeu de cartes en ligne avec des combats au tour par tour en 1v1 et 2v2, un mode classé et un système de progression des joueurs et des cartes.
+      </p>
+      <a class="project-visual rift-preview" href="assets/rift-battleground-combat.png" target="_blank" rel="noopener" aria-label="Agrandir la capture de Rift Battleground TCG">
+        <img loading="lazy" decoding="async" src="assets/rift-battleground-combat.png" width="1915" height="910" alt="Un combat de Rift Battleground TCG avec six cartes réparties entre les deux joueurs.">
+      </a>
+      <a class="secondary project-link" href="https://rift-battleground-tcg.pages.dev/" rel="noopener" target="_blank">
+       Voir le prototype ↗
+      </a>
+     </article>
+    </div>
+   </section>
+
+<section id="veille" class="watch-intro" aria-labelledby="titre-veille">
+      <h2 class="section-title" id="titre-veille">Veille informatique</h2>
+      <h3>Comment accélérer un site web sur mobile ?</h3>
+      <p>Cette veille porte sur le poids des images et le chargement des animations. Ces deux sujets s’appliquent à mon portfolio, qui affiche une capture de Rift Battleground TCG et un réseau animé en arrière-plan.</p>
+    </section>
+    <section aria-labelledby="axes-veille">
+      <h2 id="axes-veille">Deux pistes à suivre</h2>
+      <div class="cards">
+        <article class="project-card newsletter-card">
+          <h3>Alléger les images</h3>
+          <p>Comparer le PNG et le WebP sur la capture de Rift. L’objectif est de réduire le poids du fichier tout en gardant les détails des cartes lisibles.</p>
+        </article>
+        <article class="project-card">
+          <h3>Limiter le coût des animations</h3>
+          <p>Comparer la fluidité de la page avec et sans le réseau animé, puis vérifier que le mode de mouvement réduit affiche bien un fond statique.</p>
+        </article>
+      </div>
+    </section>
+    <section aria-labelledby="suivi-veille">
+      <h2 id="suivi-veille">Comment suivre les résultats</h2>
+      <p>Pour chaque essai, relever la date, le poids du fichier et le résultat sur mobile. Garder les mêmes conditions de test pour pouvoir comparer les versions.</p>
+    </section>
+
+<section id="contact">
+    
+    <h2 class="section-title">
+     Me contacter.
+    </h2>
+    <article>
+     <p>
+      E-mail : nathanlorentbonjour@gmail.com
+     </p>
+      <a href="#cv">Curriculum vitæ</a>
+    </article>
+   </section>
   </main>
 </body>
 </html>

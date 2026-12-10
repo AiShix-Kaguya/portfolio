@@ -80,7 +80,7 @@ nav a[aria-current="page"] { color: var(--accent); text-decoration: underline; t
 .intro { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); align-items: center; gap: clamp(24px, 5vw, 72px); min-height: min(680px, calc(100svh - 155px)); }
 .track { color: var(--accent); font-weight: 650; }
 .intro h1 { font-size: clamp(42px, 6vw, 80px); }
-section:not(.intro) h1 { font-size: clamp(40px, 6vw, 66px); margin-top: 0; }
+.section-title { font-size: clamp(40px, 6vw, 66px); margin-top: 0; }
 .subtitle { font-size: 19px; }
 .actions { justify-content: flex-start; }
 .console { border: 1px solid var(--line); border-radius: 16px; background: var(--surface); overflow: hidden; box-shadow: 12px 12px 0 var(--soft); }
@@ -201,7 +201,7 @@ nav a:hover, nav a[aria-current="page"] {
 .home .console pre { color: var(--text); }
 .code-keyword { color: var(--rift-accent); }
 .code-string { color: var(--accent); }
-section:not(.intro) h1::after {
+.section-title::after {
   content: '';
   display: block;
   width: 52px;
@@ -394,4 +394,12 @@ section:not(.intro) h1::after {
   .cv-card { flex-direction: column; }
   .actions { margin-top: 20px; }
   .actions > a { padding-inline: 14px; }
+}
+
+.section-title { line-height: 1.04; letter-spacing: -.065em; margin-bottom: 25px; }
+@media (max-width: 720px) {
+  .nav-inner nav { column-gap: clamp(5px, 2vw, 14px); }
+  nav a { white-space: normal; }
+  .home .intro .actions, .cv-card .actions { gap: 8px; }
+  .actions > a { display: inline-flex; align-items: center; min-height: 44px; }
 }
