@@ -104,13 +104,13 @@ html[data-theme="dark"] .button,
 html[data-theme="dark"] .filters button.active { color: #161616; }
 body { isolation: isolate; position: relative; }
 .backdrop {
-  position: absolute;
+  position: fixed;
   inset: 0;
   width: 100%;
   height: 100%;
   z-index: -1;
   pointer-events: none;
-  mask-image: linear-gradient(transparent, black 16%, black 84%, transparent);
+  mask-image: linear-gradient(transparent, black 10%, black 94%, transparent);
 }
 html[data-theme="light"] .button,
 html[data-theme="light"] .filters button.active { color: var(--text); }

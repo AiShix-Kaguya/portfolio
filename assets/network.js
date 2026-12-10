@@ -9,9 +9,12 @@ let nodeColor;
 let linkColor;
 let frame;
 let previousTime;
+let pulseTime = 0;
+let connectionRadius = 150;
 
 function draw(step = 0) {
   context.clearRect(0, 0, width, height);
+  pulseTime += step;
   for (const node of nodes) {
     const dx = node.x - pointer.x;
     const dy = node.y - pointer.y;
@@ -30,10 +33,10 @@ function draw(step = 0) {
     for (let next = index + 1; next < nodes.length; next++) {
       const other = nodes[next];
       const distance = Math.hypot(node.x - other.x, node.y - other.y);
-      if (distance >= 145) continue;
+      if (distance >= connectionRadius) continue;
       const nearPointer = Math.hypot(node.x - pointer.x, node.y - pointer.y) < 160
         || Math.hypot(other.x - pointer.x, other.y - pointer.y) < 160;
-      context.globalAlpha = (1 - distance / 145) * (nearPointer ? 0.65 : 0.32);
+      context.globalAlpha = (1 - distance / connectionRadius) * (nearPointer ? 0.85 : 0.52);
       context.beginPath();
       context.moveTo(node.x, node.y);
       context.lineTo(other.x, other.y);
@@ -44,9 +47,10 @@ function draw(step = 0) {
   context.fillStyle = nodeColor;
   for (const node of nodes) {
     const nearPointer = Math.hypot(node.x - pointer.x, node.y - pointer.y) < 140;
-    context.globalAlpha = nearPointer ? 0.78 : 0.4;
+    const pulse = (Math.sin(pulseTime * 0.027 + node.phase) + 1) / 2;
+    context.globalAlpha = nearPointer ? 0.95 : 0.46 + pulse * 0.22;
     context.beginPath();
-    context.arc(node.x, node.y, nearPointer ? 2.2 : 1.6, 0, Math.PI * 2);
+    context.arc(node.x, node.y, nearPointer ? 2.7 : 1.5 + pulse * 0.6, 0, Math.PI * 2);
     context.fill();
   }
 }
@@ -58,8 +62,10 @@ function resize() {
   canvas.width = width * scale;
   canvas.height = height * scale;
   context.setTransform(scale, 0, 0, scale, 0, 0);
-  const count = Math.max(32, Math.min(115, Math.round(width * height / 14500)));
+  connectionRadius = width < 720 ? 110 : 160;
+  const count = Math.max(32, Math.min(150, Math.round(width * height / 8400)));
   nodes = Array.from({ length: count }, () => ({
+    phase: Math.random() * Math.PI * 2,
     x: Math.random() * width,
     y: Math.random() * height,
     vx: (Math.random() - 0.5) * 0.45,
